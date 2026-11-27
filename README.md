@@ -4,7 +4,7 @@
 > ফোনের IR blaster দিয়ে BLDC সিলিং ফ্যান চালান — ফ্রি, বিজ্ঞাপন নেই, ইন্টারনেট লাগে না।
 
 <p align="center">
-  <a href="../../releases/latest"><img src="https://img.shields.io/badge/DOWNLOAD-APK-22C55E?style=for-the-badge&logo=android&logoColor=white" alt="Download APK"></a>
+  <a href="../../releases/latest/download/BLDC-Fan-Remote.apk"><img src="https://img.shields.io/badge/DOWNLOAD-APK-22C55E?style=for-the-badge&logo=android&logoColor=white" alt="Download APK"></a>
   <img src="https://img.shields.io/badge/Platform-Android%208%2B-3DDC84?logo=android&logoColor=white" alt="Android 8+">
   <img src="https://img.shields.io/badge/Ads-None-brightgreen" alt="No ads">
   <img src="https://img.shields.io/badge/Internet-Not%20needed-blue" alt="Offline">
@@ -52,7 +52,7 @@
 
 ## 📥 Install
 
-1. Download **`BLDC-Fan-Remote.apk`** from [**Releases**](../../releases/latest).
+1. Tap the **DOWNLOAD APK** button above (or get **`BLDC-Fan-Remote.apk`** from [**Releases**](../../releases/latest)).
 2. Open it and allow **Install unknown apps** if asked.
 3. If Google Play Protect shows a warning, tap **Install anyway**. It appears because the app isn't from the Play Store; the app has no internet access and collects no data.
 
